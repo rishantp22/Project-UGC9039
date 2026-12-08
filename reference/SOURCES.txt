@@ -1,0 +1,32 @@
+
+Instrument atlas:
+  Johnston, H. 1990, Atlas of Arc Lines for the Double Spectrograph.
+  https://sites.astro.caltech.edu/palomar/observer/200inchResources/dbsp/dbspArcAtlas.pdf
+  Saved as dbspArcAtlas.pdf. The red-camera neon section provides visual
+  line identification; NIST tables supply the numerical calibration values.
+
+NIST Handbook of Basic Atomic Spectroscopic Data:
+  https://physics.nist.gov/PhysRefData/Handbook/Tables/neontable2.htm
+  https://physics.nist.gov/PhysRefData/Handbook/Tables/argontable2.htm
+  Saved HTML pages and nist_near_lines.csv (6450 < wavelength < 7250 A).
+  Optical wavelengths are AIR, not vacuum. CSV relative intensities retain
+  the source values. The synthetic spectrum uses neutral lines only,
+  sigma=0.85 A, and arbitrary relative amplitudes. Do not infer lamp
+  abundances from these intensities. These numerical atomic data were
+  transcribed/extracted for wavelength identification, not prose reproduction.
+
+Science background:
+  Rubin, V. C., Ford, W. K., Jr., & Thonnard, N. 1980, ApJ, 238, 471.
+  https://doi.org/10.1086/158003
+  https://articles.adsabs.harvard.edu/pdf/1980ApJ...238..471R
+
+Methods background:
+  Tonry, J., & Davis, M. 1979, AJ, 84, 1511.
+  https://doi.org/10.1086/112569
+  https://articles.adsabs.harvard.edu/pdf/1979AJ.....84.1511T
+  Cited for cross-correlation motivation, not copied as an implementation.
+
+Paper format:
+  https://journals.aas.org/aastex-package-for-manuscript-preparation/
+  https://journals.aas.org/wp-content/uploads/2021/02/aastex631.cls
+  The official AASTeX 6.3.1 class.

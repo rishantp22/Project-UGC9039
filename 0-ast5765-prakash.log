@@ -1,0 +1,2069 @@
+Rishant Prakash
+Log for AST 5765, Fall 2026
+*****IN: Wed Aug 26 15:25:14 EDT 2026
+Started Homework 0.
+Opened TextEdit and created my AST 5765 work log.
+
+Name: Rishant Prakash
+
+Username: prakash
+
+What astronomy classes have you taken?
+My academic background is primarily in geological sciences, Earth science, planetary science, and isotope geochemistry.
+
+Are you generally comfortable with calculus and physics?
+I have experience with calculus and physics through my Earth and planetary science coursework, although my background is stronger in geological sciences than in physics. I would like to strengthen my physics and quantitative background through this course.
+
+Have you ever programmed a computer?
+Yes.
+
+In what language(s)?
+Python, Java (10 years ago), C++ for a class Numerical Methods (at Arizona State University)
+
+Have you taken a programming class, and if so which?
+I have used programming for scientific work (Plotting, regression, Chi^2 for data analysis fro my MS thesis on three-dimensional supernova modeling output files but have not taken a dedicated programming course.
+
+Have you taken statistics or probability?
+No.
+
+Will you be attending the DPS conference this year, or will you be away otherwise?
+I'm a first year PhD student, currently I do not have anything to present.
+
+Why are you taking this course?
+I am taking this course to develop stronger skills in astronomical data analysis, scientific programming, statistics, and computational methods that I can apply to my PhD research in planetary science.
+
+Are there particular topics you hope to learn?
+I would like to improve my Python-based scientific data analysis, statistical analysis, visualization, uncertainty analysis, model-data comparison, and methods for working with large astronomical and planetary-science datasets.
+
+If you have programmed outside of a course before, please briefly describe:
+I have used Python for scientific data analysis, plotting, statistical comparisons, and working with research datasets (million data points).
+
+If you have worked with scientific data before, briefly describe your experience:
+I have worked extensively with laboratory and computational scientific datasets in isotope geochemistry and planetary science. My research has included Cr and Ti isotope measurements of presolar oxide grains, comparison of measured isotope ratios with three-dimensional core-collapse supernova model outputs, statistical model-data matching, and analysis of electron-microprobe and compositional data from synthetic Ti-CMAS glasses that I build using high-T gas mixing furnace.
+
+Please describe any projects in astronomy, including involvement in amateur groups, owning a telescope, research, etc.:
+My research focuses on cosmochemistry and planetary science. I have studied presolar oxide nanograins and compared their Cr-Ti isotopic compositions with three-dimensional core-collapse supernova models to investigate their stellar origins. I also work on developing synthetic Ti-CMAS glass standards for in situ titanium-isotope measurements of calcium-aluminum-rich inclusions (CAIs). My PhD research will involve isotope geochemistry of early Solar System materials.
+
+
+
+
+How I will complete and submit the homework:
+
+1. I will create a folder named hw0_rishant on my Desktop.
+
+2. After completing my log file, I will copy
+0-ast5765-rishant.log
+from my Desktop into the hw0_rishant folder.
+
+3. I will zip the hw0_rishant folder by right-clicking the folder and selecting "Compress hw0_rishant". This will create hw0_rishant.zip.
+
+4. I will log in to Webcourses, open the Homework 0 assignment for AST 5765, upload hw0_rishant.zip, and submit the assignment. (Although, I've not been registered in the coursework yet, so probably I shall be emailing the file to Prof Joseph Harrington and TA Cameron Collyer.
+
+
+*****OUT: Wed Aug 26 15:36:05 EDT 2026
+
+*****IN: Mon Aug 31 21:26:06 EDT 2026
+HW1. 
+Working directory: /Users/cosmic-rishant/Desktop/HW_AST_5765C/ast5765
+Name: Rishant Prakash. Course: AST 5765C, Fall 2026.
+username: prakash.
+
+Reviewed the syllabus, homework sheets, installation instructions
+homework format rules and worklog instructions.
+Created homework/hw1_prakash
+
+HW1's listed deadline is August 31 at 14:30;
+
+....
+
+
+.....
+
+
+......
+
+
+...
+
+SICK- attended the class through zoom.
+.....
+
+
+.....
+
+
+.....
+Finished partially but never uploaded the file, late submission.
+Screenshots for HW1 shows the complete environment verification output.
+
+*****OUT: Mon Aug 31 26 15:36:05 EDT 2026]
+
+*****IN: Mon Sep 07 09:16:56 EDT 2026
+(Labor Day)
+
+HW2.
+Working directory: /Users/cosmic-rishant/Desktop/HW_AST_5765C/ast5765
+
+Name: Rishant Prakash. Course: AST 5765C, Fall 2026.
+username: prakash.
+
+Reviewed the syllabus, homework sheets, Git and
+Stokes handouts, homework format rules and worklog instructions,
+literature,lectures, handouts and tools.
+Created homework/hw2_prakash.
+
+HW2's deadline: September 9 at 14:30.
+
+Local environment: macOS 26.6.2, arm64; Apple Command Line Tools installed;
+git 2.39.5 (Apple Git-154). The default Miniconda environment lacks the
+scientific packages. The existing /opt/anaconda3 environment has:
+Python 3.14.7, NumPy 2.4.6, SciPy 1.18.0, Matplotlib 3.11.0,
+pandas 3.0.5, IPython 9.15.0, Notebook 7.5.7, JupyterLab 4.5.9,
+nbconvert 7.17.1, ipykernel 6.31.0, Spyder 6.1.5 and Astropy 8.0.1.
+Used this existing installation.
+
+Update Tuesday Sep 08 17:27:02 EDT 2026
+
+Initialized Git with git init -b master.
+
+Started JupyterLab
+Saved the Python version and package results with a notebook screenshot:
+homework/hw1_prakash/hw1_prakash_problem2_python.png.
+
+HW2 calculations in homework/hw2_prakash/hw2_prakash.py:
+Problem 2: np.arange(0, 1001, dtype=np.int64) creates 1001 integers with
+minimum 0 and maximum 1000. Promoted x to float64 before rescaling x in
+place by 2*pi/1000. The conversion allocates floating-point storage;
+integer storage cannot represent fractional radians. The rescaled range
+is 0.0 to 6.283185307179586 radians. Applied np.sin(x) elementwise.
+y[234] = 0.994951016981300. Index 234 is the 235th element.
+
+Problem 3: plotted y against x with axis labels, units, pi ticks, a grid
+and a legend. Saved hw2_prakash_problem3_sine.png with Matplotlib at
+300 dpi.
+
+Problem 4: np.linspace(-1., 1., 101) creates the ramp with spacing 0.02.
+Preserved an independent original copy, then used np.clip with out=r to
+limit the working array to [-0.5, 0.5]. Plotted the original and clipped
+curves together and saved hw2_prakash_problem4_ramp.pdf.
+
+Problem 5: wrote the descriptions of Astropy and Photutils in a printed
+triple-single-quoted string, with the required package URLs:
+https://www.astropy.org/
+https://photutils.readthedocs.io/en/stable/
+
+On Mac (locally):
+source tools/course_shell.sh
+python homework/hw2_prakash/hw2_prakash.py
+Saved the printed results in hw2_prakash_local_run.txt.
+
+
+Prepared hw2_prakash.slurm using the web-course template, the ast5765
+environment and the Slurm submission directory. It runs hw2_prakash.py.
+
+Update Wed Sep 09 00:43:21 EDT 2026
+
+Connected GitHub CLI 2.100.0 to rishantp22. Changed the course repository
+to private. Set the local commit email to
+150193813+rishantp22@users.noreply.github.com.
+
+Committed and pushed the course files:
+git add .gitignore README.md 0-ast5765-prakash.log homework tools handouts lectures
+git commit -m "Prepare HW1 environment evidence and complete local HW2 solution"
+git push -u origin master
+
+The first push had a DNS failure; the retry succeeded.
+
+hw2_prakash_problem6_git_files.png
+hw2_prakash_problem6_git_history.png
+Executed and saved both homework notebooks with their outputs. The main
+HW2 submission file is hw2_prakash.py;
+
+*****OUT: Wed Sep 09 00:43:21 EDT 2026
+
+
+*****IN: Wed Sep 09 01:15:07 EDT 2026
+
+
+The August 30 announcement says that the course Stokes accounts
+already exist. A new account request is not needed.
+
+ri061277@stokes.ist.ucf.edu
+
+
+Updated the draft packages and checked
+file integrity, extraction and execution again. hw1_screenshot_steps.md
+
+HW1 Git terminal/Desktop screenshot; Stokes login screenshot;
+HW2 execution, transfers and archive creation on Stokes; Webcourses
+submission and the listed HW0 peer reviews.
+
+*****OUT: Wed Sep 09 01:18:37 EDT 2026
+
+
+*****IN: Wed Sep 09 01:26:55 EDT 2026
+
+Revised the wording and comments in the homework files and notes.
+Kept the numerical calculations and completion status consistent.
+Refreshing notebook outputs and screenshots from the current files.
+
+
+HW2- solutions to questions for sine PNG and ramp PDF.
+Captured the refreshed HW1 notebook with all package versions visible.
+The name header and technical comments are consistent across the files.
+
+*****OUT: Wed Sep 09 01:32:36 EDT 2026
+
+
+*****IN: Wed Sep 09 01:36:46 EDT 2026
+
+Pushed the revised homework files to the private course repository.
+Commit: 7d4a913 (Update homework notes and comments).
+Saved fresh GitHub folder and history screenshots showing that commit.
+
+I am trying to log in to Stokes for AST 5765. SSH accepts the connection and asks for my UCF password, followed by a “Verification code.” My normal UCF Microsoft Authenticator code is not being accepted, and I do not believe I have previously enrolled an ARCC/Stokes authenticator token
+
+*****OUT: Wed Sep 09 01:38:46 EDT 2026
+
+******IN: Wed Sep  9 13:56:20 EDT 2026
+
+Finalized HW1 and HW2 for submission, added a few missing screenshots in HW1.
+
+******OUT: Wed Sep  9 13:57:23 EDT 2026
+
+*******IN: Wed Sep 9 15:22:21 EDT 2026
+
+Attempting answers to questions in class.
+
+what are all effects that affect the measurement?
+-Temp
+-Built quality of the measuring tape
+
+
+What if the tape was only 1m?
+-
+What if stick was in half-inches, not centimeters, but we didn’t notice?
+What if it was a metal stick?
+
+*****IN Sun Sep 20 20:34:00 EDT 2026
+Started work on Homework 3 and Homework 4.
+Created the homework folders using mkdir in Terminal.
+
+Created new folder hw3_prakash using Terminal by using "mkdir hw3_prakash"
+Created python file for work "hw3_prakash.py" using "touch hw3_prakash.py" in the folder hw3_prakash
+
+
+Copied the course support-module template into my Homework 3 directory.
+
+Problem 2(b) - Structure of the supplied module template
+The template contains a module-level docstring at the top, imports near the beginning of the file, function definitions, function-level docstrings, examples, and comments. The module docstring explains the purpose of the file. Imports are kept at the top so that all dependencies used by the functions are clear. Each function has its own docstring that explains what it does, its parameters, its return value, and an example. Comments make the code easier to follow. The example section is also useful for testing with doctest.
+
+Problem 2(c-d) - Cleaning the template and starting square
+I copied the supplied module template and removed imports and example material that were not needed for this assignment. I kept NumPy because the functions operate on numerical arrays and Matplotlib pyplot because squareplot creates a plot. I then replaced the example function with a function named square.
+
+Problem 2(e-f) - Writing and testing square
+I implemented square using numpy.square so that one operation works for both numerical scalars and arrays of different dimensions. I tested the function with an integer scalar, a floating-point scalar, a one-dimensional NumPy array, and a two-dimensional NumPy array. I also used Python's doctest module to check the example in the function docstring.
+
+Example tests used:
+python -m doctest -v prakash_functions.py
+
+In Python:
+square(3)
+square(2.5)
+square(np.array([1, 2, 3]))
+square(np.array([[1.0, 2.0], [3.0, 4.0]]))
+
+Problem 2 - Git updates
+After creating the support file I added it to Git and committed it. I repeated this after implementing square, after testing/debugging it, and after completing the final docstring.
+
+Example commands:
+git status
+git add prakash_functions.py
+git commit -m "Start HW3 support module"
+git push
+
+git add prakash_functions.py
+git commit -m "Implement and test square function"
+git push
+
+git add prakash_functions.py hw3_prakash.py
+git commit -m "Complete HW3 square tests and documentation"
+git push
+
+To show the commit history for the required screenshot:
+git log --oneline --decorate -n 10
+
+Problem 3 - squareplot
+I added squareplot to the same support module. The function uses numpy.linspace to create the requested number of evenly spaced values including both endpoints. It calls square exactly once to create y, then plots y versus x. I added the requested axis labels and title. If saveplot is not False, the function saves the figure as a PDF using the filename supplied by the user rather than a hard-coded name. Calling squareplot(1, 7, 5, saveplot='squareplot_prakash.pdf') produces x values 1, 2.5, 4, 5.5, and 7.
+
+Problem 4 - Rubric file format
+The rubric instructions say that the rubric should be written in a separate .txt or .pdf file. I used a .txt file.
+
+Problem 5(a) - Logging in to Stokes
+From my local terminal I used SSH with my UCF/Stokes username:
+ssh ri061277@stokes.ist.ucf.edu
+
+After authentication, I verified that I was on Stokes with:
+hostname
+pwd
+
+Problem 5(b) - Creating the HW3 directory on Stokes
+On Stokes I navigated to the appropriate homework location and created the folder with mkdir:
+mkdir -p hw3_prakash
+cd hw3_prakash
+
+Problem 5(c) - Copying Python files to Stokes
+From a LOCAL terminal, not from inside the Stokes SSH session, I can use scp to upload the homework files. For example, if my local terminal is already inside the hw3_prakash folder:
+scp hw3_prakash.py prakash_functions.py hw3_rubric.txt ri061277@stokes.ist.ucf.edu:~/hw3_prakash/
+
+I can also copy the plot and screenshots similarly:
+scp squareplot_prakash.pdf *.png ri061277@stokes.ist.ucf.edu:~/hw3_prakash/
+
+Problem 5(d) - Testing on Stokes
+After logging into Stokes and changing into the homework directory, I tested the main program with:
+cd ~/hw3_prakash
+python hw3_prakash.py
+
+I also tested the function docstrings with:
+python -m doctest -v prakash_functions.py
+
+I checked the directory contents with:
+ls -lh
+
+Problem 5(e-f) - Git/GitHub and screenshot
+After testing I checked the repository status, added the updated files, committed them, and pushed them to GitHub:
+git status
+git add .
+git commit -m "Test HW3 on Stokes"
+git push
+
+I displayed the history for the requested screenshot with:
+git log --oneline --decorate -n 10
+
+Problem 5(h-i) - Copying the log, creating tar.gz, and submitting
+I first copied my log file into the HW3 directory. Once all required files were in hw3_prakash, I moved to the directory ABOVE hw3_prakash and created a compressed tar archive:
+cd ~
+tar -czvf hw3_prakash.tar.gz hw3_prakash/
+
+I verified that the archive existed with:
+ls -lh hw3_prakash.tar.gz
+
+From my LOCAL computer, I then changed into my local handin directory and downloaded the archive from Stokes using scp:
+cd ~/ast4762/handin
+scp ri061277@stokes.ist.ucf.edu:~/hw3_prakash.tar.gz .
+
+I verified the downloaded file using:
+ls -lh hw3_prakash.tar.gz
+
+Homework 4 - Read/Write Files and Probability
+
+Date: 21 September 2026
+Course: AST 5765
+Name: Rishant Prakash
+
+
+Problem 1 - Create Homework 4 folder
+
+I used the terminal to navigate to my class homework directory and created a new folder for Homework 4.
+
+Commands used:
+
+cd /Users/cosmic-rishant/Desktop/HW_AST_5765C/ast5765/homework
+mkdir hw4_prakash
+cd hw4_prakash
+
+I created my main homework file using the required naming convention:
+
+hw4_prakash.py
+
+I also made sure that my name, assignment number, and date were included as comments at the top of the Python file.
+
+
+Problem 2 - Gaussian Distribution
+
+
+Problem 2(a)
+
+The goal was to generate a random sample of 10,000 values drawn from a Gaussian distribution with:
+
+mean, mu = 55
+standard deviation, sigma = 13
+number of draws, N = 10000
+
+I used NumPy's random.normal function because it generates random samples from a normal/Gaussian distribution.
+
+The main command used was:
+
+sample = np.random.normal(mu, sigma, N)
+
+I printed the sample mean and sample standard deviation to check that the generated sample was reasonably close to the parent Gaussian distribution.
+
+For my generated sample, the values were approximately:
+
+Sample mean = 54.918
+Sample standard deviation = 12.973
+
+These values are close to the requested parent distribution values of mu = 55 and sigma = 13, which is expected for a large random sample.
+
+
+Problem 2(b)
+
+I plotted a histogram of the 10,000 random Gaussian values.
+
+The assignment required histogram bins from x = 0 to x = 100 with a width of 1 unit.
+
+I created the bin edges using NumPy and plotted the histogram using Matplotlib.
+
+I labeled the axes and included a descriptive title so that the plot would be publication-ready.
+
+The histogram was saved as:
+
+hw4_prakash_problem2b_histogram.png
+
+The x-axis represents the sampled value and the y-axis represents the number of draws in each bin.
+
+
+Problem 2(c)
+
+I calculated the analytic Gaussian distribution using the formula:
+
+f(x) = 1 / (sigma * sqrt(2*pi)) *
+       exp(-(x - mu)^2 / (2*sigma^2))
+
+The homework instructed us to evaluate the Gaussian at the center of each histogram bin.
+
+Since the analytic Gaussian is a probability density, its values are much smaller than the number of points in the histogram.
+
+To compare the Gaussian directly with the histogram, I multiplied the Gaussian by the total number of draws, N.
+
+Because the histogram bin width is 1, the expected number of draws in each bin is:
+
+expected counts = N * Gaussian(x) * bin width
+
+with bin width = 1.
+
+I overplotted this Gaussian curve on top of the histogram.
+
+The combined plot was saved as:
+
+hw4_prakash_problem2c_gaussian_overlay.png
+
+The Gaussian curve follows the general shape of the randomly generated histogram, as expected.
+
+
+Problem 3 - AST 5765
+
+
+Problem 3(a) - Gaussian FWHM
+
+I derived the relationship between the full width at half maximum and sigma for a Gaussian distribution.
+
+For a Gaussian:
+
+f(x) = A * exp(-(x - mu)^2 / (2*sigma^2))
+
+At half maximum:
+
+f(x) = A / 2
+
+Therefore:
+
+1/2 = exp(-(x - mu)^2 / (2*sigma^2))
+
+Taking the natural logarithm:
+
+ln(1/2) = -(x - mu)^2 / (2*sigma^2)
+
+Since:
+
+ln(1/2) = -ln(2)
+
+this becomes:
+
+(x - mu)^2 = 2*sigma^2*ln(2)
+
+Therefore:
+
+|x - mu| = sigma*sqrt(2*ln(2))
+
+The distance from the center to either half-maximum point is:
+
+sigma*sqrt(2*ln(2))
+
+The full width between the two half-maximum points is therefore:
+
+FWHM = 2*sigma*sqrt(2*ln(2))
+
+Numerically:
+
+2*sqrt(2*ln(2)) = 2.35482
+
+Therefore:
+
+FWHM approximately equals 2.354*sigma
+
+
+Problem 3(b) - Meaning of a line on a log-log plot
+
+A straight line on a log-log plot represents a power-law relationship.
+
+Suppose the line in log space is:
+
+log10(y) = m*log10(x) + b
+
+where:
+
+m = slope
+b = intercept
+
+Taking 10 to the power of both sides gives:
+
+y = 10^(m*log10(x) + b)
+
+Using exponent rules:
+
+y = 10^b * 10^(m*log10(x))
+
+and:
+
+10^(m*log10(x)) = x^m
+
+Therefore:
+
+y = 10^b * x^m
+
+If:
+
+A = 10^b
+
+then:
+
+y = A*x^m
+
+Therefore, the slope of a straight line on a log-log plot gives the power-law exponent m, and the intercept gives log10(A).
+
+
+Git/GitHub work
+
+I checked the status of my Git repository using:
+
+git status
+
+I added my Homework 4 files using:
+
+git add homework/hw4_prakash
+
+I committed the files using a descriptive commit message such as:
+
+git commit -m "Add Homework 4 Gaussian analysis"
+
+I then pushed the changes to GitHub using:
+
+git push origin master
+
+I checked my commit history using:
+
+git log --oneline --decorate -n 10
+
+I saved a screenshot of the Git history and placed it inside the hw4_prakash folder using an appropriate descriptive filename.
+
+
+Testing Homework 4 on Stokes
+
+I logged in to Stokes from my Mac terminal using:
+
+ssh ri061277@stokes.ist.ucf.edu
+
+Once logged in, I created the Homework 4 folder using:
+
+mkdir -p ~/hw4_prakash
+
+I then exited Stokes so that I could copy my local files using scp.
+
+From my Mac terminal I copied the Python file and generated plot files to Stokes.
+
+Example:
+
+scp /Users/cosmic-rishant/Desktop/HW_AST_5765C/ast5765/homework/hw4_prakash/hw4_prakash.py \
+ri061277@stokes.ist.ucf.edu:~/hw4_prakash/
+
+I similarly copied the PNG files and Git history screenshot into the same Stokes folder.
+
+I then logged back into Stokes:
+
+ssh ri061277@stokes.ist.ucf.edu
+
+and changed into the Homework 4 folder:
+
+cd ~/hw4_prakash
+
+I checked the contents with:
+
+ls -lh
+
+I tested the Python code using:
+
+python3 hw4_prakash.py
+
+The program ran successfully and generated the expected output and plots.
+
+
+Copying the log to Stokes
+
+After finishing the homework and updating this log, I copied the course log file into the Homework 4 folder on Stokes.
+
+The log file follows the class naming convention:
+
+0-ast5765-prakash.log
+
+I verified that the Python file, plots, screenshot, and log file were all present in the hw4_prakash folder.
+
+
+Creating the tar.gz file
+
+On Stokes, I moved to the directory above hw4_prakash:
+
+cd ~
+
+I created a compressed tar archive using:
+
+tar -czvf hw4_prakash.tar.gz hw4_prakash/
+
+I checked that the tar.gz file had been created successfully using:
+
+ls -lh hw4_prakash.tar.gz
+
+I also checked the contents of the archive using:
+
+tar -tzf hw4_prakash.tar.gz
+
+
+Downloading the final submission
+
+On my local Mac, I changed into my class handin directory:
+
+cd /Users/cosmic-rishant/Desktop/HW_AST_5765C/ast5765/handin
+
+I downloaded the completed tar.gz file from Stokes using:
+
+scp ri061277@stokes.ist.ucf.edu:~/hw4_prakash.tar.gz .
+
+I checked that the file downloaded successfully using:
+ls -lh hw4_prakash.tar.gz
+
+The final file to submit to Webcourses is:
+hw4_prakash.tar.gz
+
+****Out Mon Sep 21 00:35:06 EDT 2026
+
+****In Fri 25 2:00:15 EDT 2026
+Rishant Prakash
+AST 5765: Advanced Astronomical Data Analysis
+Practicum 3: Fitting Data
+Date: September 25, 2026
+
+Work completed
+--------------
+1. Read practicum3_1.dat with numpy.loadtxt().
+2. Split the file into two 100-point data sets:
+   - Model 1: first 100 rows
+   - Model 2: last 100 rows
+3. Plotted Model 1 with matplotlib.
+
+Linear fitting
+--------------
+Used the class linfit.py file
+
+    a, b, sa, sb, chisq, prob, covar, yfit = linfit.linfit(y, x, y_unc)
+
+For Model 1 with sigma_y = 0.5, I obtained approximately:
+
+    intercept = 1.29963 +/- 0.09982
+    slope     = 3.18486 +/- 0.01751
+    chi-square = 83.9136
+    probability of a worse chi-square = 0.8439
+
+The true model used to generate the data is:
+
+    y = 3.2*x + 1.2
+
+Both the true slope (3.2) and true intercept (1.2) are within 3 sigma
+of the fitted parameters.
+
+Effect of changing assumed y uncertainty
+----------------------------------------
+I repeated the fit for sigma_y = 0.2, 0.5, and 0.9.
+
+Because all points were assigned the same uncertainty, changing sigma_y
+did not change the best-fit slope or intercept. It did change:
+- the uncertainties on the fitted parameters,
+- chi-square,
+- the probability of obtaining a worse chi-square.
+
+Smaller sigma_y made the same residuals look more significant, producing
+a larger chi-square. Larger sigma_y produced a smaller chi-square and
+larger formal parameter uncertainties.
+
+Goodness-of-fit plot
+--------------------
+Plotted Model 1 data with y error bars of 0.5 and overplotted the fitted
+linear model. Saved the figure as:
+
+    practicum3_prakash_problem1c_linear_fit.png
+
+Model 2
+-------
+Applied the same linear fitting procedure to the quadratic data.
+
+The linear fit gave approximately:
+
+    intercept = -50.5601
+    slope     = 31.5714
+    chi-square = 240064.44
+    probability ~ 0
+
+Conclusion: the linear model is not appropriate for Model 2.
+
+Reasons:
+1. The data visibly curve away from a straight line, so the residuals
+   would be systematic rather than random.
+2. The chi-square is extremely large and the probability of obtaining
+   a worse chi-square is essentially zero.
+
+I then fit the data with a quadratic model using numpy.polyfit().
+The fitted quadratic was approximately:
+
+    y = 3.19234*x^2 + 0.06049*x + 1.17545
+
+This is close to the true generating model:
+
+    y = 3.2*x^2 + 1.2
+
+The quadratic fit gave approximately:
+
+    chi-square = 82.5311
+    degrees of freedom = 97
+    probability = 0.8524
+
+Sigma clipping exercise
+-----------------------
+Created a 400-element CCD-like data array:
+- 396 draws from a Poisson distribution with lambda = 10000
+- 4 draws from a uniform distribution from 0 to 1,000,000
+
+Used a fixed random seed for reproducibility.
+
+Calculated the original mean and median. The median was much closer to
+10000 because it is less sensitive to the four extreme bad pixels.
+
+Calculated the original standard deviation and made a Boolean mask that
+kept only points within 5 sigma of the median:
+
+    mask = np.abs(sample - median_original) <= 5.0 * std_original
+
+Then created the clipped subsample with:
+
+    subsample = sample[mask]
+
+After clipping, the mean moved closer to the median and the standard
+deviation decreased substantially because extreme outliers were removed.
+
+
+Main output figures
+-------------------
+practicum3_prakash_problem1a_model1.png
+practicum3_prakash_problem1c_linear_fit.png
+practicum3_prakash_problem1d_bad_linear_fit.png
+practicum3_prakash_problem1d_quadratic_fit.png
+****Out Fri Sep 25 18:35:06 EDT 2026
+
+****In Sun Sep 27 9:00:05 EDT 2026
+
+
+Rishant Prakash
+AST 5765: Advanced Astronomical Data Analysis
+Homework 5: Probability and Error Analysis
+Due: September 28, 2026, 2:30 PM
+
+Problem 1
+---------
+Created the homework folder:
+
+    hw5_prakash
+
+Main homework file:
+
+    hw5_prakash.py
+
+The file contains the usual course header and comments explaining each
+step.
+
+Problem 2: Continue sigma clipping
+----------------------------------
+Recreated the 400-element Practicum 3 data set:
+- 396 Poisson draws with lambda = 10000
+- 4 uniform draws between 0 and 1,000,000
+
+Used a fixed random seed so that the Practicum 3 and Homework 5 results
+were reproducible.
+
+The first 5-sigma clipping step reproduced the Practicum 3 procedure.
+I then repeated the clipping on the resulting subsample to make the
+required sub-subsample.
+
+After the second clipping, the final results were approximately:
+
+    mean   = 9991.35
+    median = 9994.0
+    standard deviation = 95.93
+    number of retained points = 396
+
+The final mean and median differ by only about 2.65 counts.
+
+For a Poisson distribution with lambda = 10000, the expected standard
+deviation is:
+
+    sqrt(10000) = 100
+
+The final measured standard deviation (~95.93) is close to the expected
+Poisson value of 100.
+
+This clipping method will not always remove every bad pixel because:
+1. a bad value can still lie inside the chosen rejection threshold;
+2. extreme outliers can inflate the initial standard deviation and make
+   the rejection range too wide.
+
+Problem 3: sigrej()
+-------------------
+Wrote a function called sigrej() that accepts:
+1. the data array,
+2. a tuple of sigma rejection limits,
+3. an optional Boolean mask.
+
+The function starts with all points good if no mask is supplied.
+If a mask is supplied, True means good and False means bad.
+
+For each rejection limit, the function:
+1. selects the currently good data,
+2. calculates the mean and standard deviation,
+3. marks points farther than N sigma from the mean as bad,
+4. preserves any points that were already marked False.
+
+The function returns the final Boolean mask.
+
+Example use:
+
+    clean_mask = sigrej(sample, (5.0, 5.0))
+    cleaned_data = sample[clean_mask]
+
+The mean of the cleaned data matched the manual two-step clipping result:
+
+    mean from Problem 2 = approximately 9991.35
+    mean from sigrej()  = approximately 9991.35
+    difference          = 0.0
+
+Testing
+-------
+Tested the sigrej() docstring example with:
+
+    python -m doctest -v hw5_prakash.py
+
+The doctest passed.
+
+Git
+---
+Added the HW5 folder to Git:
+
+    git add homework/hw5_prakash
+
+Committed the homework:
+
+    git commit -m "Complete Homework 5 sigma rejection"
+
+Pushed the work to GitHub:
+
+    git push origin master
+
+Displayed the recent Git history with:
+
+    git log --oneline --decorate -n 10
+
+Saved a screenshot of the Git history in the HW5 folder.
+
+Stokes testing
+--------------
+Connected to the UCF VPN using Cisco AnyConnect and then logged into
+Stokes with:
+
+    ssh ri061277@stokes.ist.ucf.edu
+
+Created the homework folder on Stokes:
+
+    mkdir -p ~/hw5_prakash
+
+Copied the Python file and other required homework files from my Mac
+to Stokes using scp.
+
+On Stokes I changed to the homework directory:
+
+    cd ~/hw5_prakash
+
+Tested the main Python file with:
+
+    python hw5_prakash.py
+
+Also tested the sigrej() docstring example with:
+
+    python -m doctest -v hw5_prakash.py
+
+The code ran successfully.
+
+Final submission preparation
+----------------------------
+Copied the Git history screenshot and the current course log into the
+hw5_prakash folder on Stokes.
+
+Created the submission archive on Stokes using:
+
+    cd ~
+    tar -czvf hw5_prakash.tar.gz hw5_prakash/
+
+Checked the archive contents with:
+
+    tar -tzf hw5_prakash.tar.gz
+
+Downloaded the archive from Stokes to the local handin folder using scp.
+
+The final file submitted to Webcourses is:
+
+    hw5_prakash.tar.gz
+
+****Out Mon Sep 28 12:30:05 EDT 2026
+
+****In Mon Sep 28 14:41:53 EDT 2026
+
+HW5 discussion
+
+****Out Mon Sep 28 16:20:22 EDT 2026
+
+****In Wed Sep 30 3:18:11 EDT 2026
+
+CCD - Charged coupled Device- a light sensitive microchip used in telescopes to capture digital images of space by converting photons into electronic charges. Light photons strike a thin silicon wafer, freeing electrons from atoms.
+CMOS- Complementary Metal Oxide Semiconductor
+Week 7 notes downloaded. !
+
+****OUT Mon Sep 30 4:20:22 EDT 2026
+--------------------------------------------------------------------------------------------------------------
+****In Sun Oct 4 12:43:15 EDT 2026
+Practicum 4: Reading and Managing Imaging Data
+October 2, 2026
+
+I worked in the directory:
+
+/Users/cosmic-rishant/Desktop/HW_AST_5765C/ast5765/homework/hw6_prakash
+
+I kept the Practicum 4 work in a separate Python file named:
+
+practicum4_prakash.py
+
+The supplied corrected WIRC FITS data are stored in:
+
+hw6_data/
+
+I defined the data directory and FITS extension at the beginning of
+the program:
+
+datadir = "hw6_data/"
+fext = ".fits"
+
+I used os.listdir() to read the contents of the data directory instead
+of hard-coding the individual FITS filenames.
+
+The corrected data files have the prefix "rdpharocor_". I identified
+object images using the substring "stars_13s_" and dark images using
+the substring "dark_13s_".
+
+I removed the .fits extension before storing each root filename in the
+objfile and darkfile lists because the extension is stored separately
+in the variable fext.
+
+I sorted the object and dark filename lists so that their ordering is
+reproducible.
+
+The last object file was:
+
+rdpharocor_stars_13s_9
+
+The last dark file was:
+
+rdpharocor_dark_13s_2
+
+I read one object FITS file using astropy.io.fits.getdata() and used
+the shape of the data array to determine the image dimensions rather
+than hard-coding them.
+
+The image dimensions were:
+
+ny = 1024
+nx = 1024
+
+I determined the number of object and dark files using len() on the
+filename lists rather than hard-coding the numbers.
+
+nobj = 9
+ndark = 2
+
+This is preferable to hard-coding because the code will continue to
+work correctly if the number of input files changes.
+
+I created two three-dimensional NumPy arrays with dtype float64.
+
+The object cube shape was:
+
+(9, 1024, 1024)
+
+The dark cube shape was:
+
+(2, 1024, 1024)
+
+The first axis of each cube represents the individual exposures. The
+second and third axes represent the y and x image pixels.
+
+I populated the object and dark cubes by reading each appropriate FITS
+file into one slice of the corresponding 3D array.
+
+I saved the final object FITS header as objhead and the final dark FITS
+header as darkhead.
+
+The DATE-OBS value from the last object image was:
+
+2002-01-27
+
+The DATE-OBS value from the last dark image was:
+
+2002-01-27
+
+For the extra-credit part, I checked whether the TIME-OBS keyword is
+present in the object FITS header.
+
+TIME-OBS keyword present: True
+
+Therefore, TIME-OBS does exist separately in these FITS headers. I
+should inspect its actual value before giving a final explanation for
+why the assignment asks "Why not print TIME-OBS?"
+
+I tested the program locally using:
+
+python3.12 practicum4_prakash.py
+
+The code completed successfully without errors.
+
+
+Homework 6: Median Combination
+October 2026
+
+I used the FITS image organization and data cubes created during
+Practicum 4 as the starting point for Homework 6.
+
+My main Homework 6 Python file is:
+
+hw6_prakash.py
+
+The input data directory is:
+
+hw6_data/
+
+The object cube has shape:
+
+(9, 1024, 1024)
+
+The dark cube has shape:
+
+(2, 1024, 1024)
+
+
+Problem 2a
+----------
+I median-combined the stack of dark images using the NumPy median
+function:
+
+meddark = np.median(darkcube, axis=0)
+
+The important option is axis=0. The first axis of darkcube represents
+the individual dark exposures, so taking the median along axis 0
+calculates the median value at every corresponding y,x pixel location.
+
+The 3D dark cube therefore becomes one 2D median-combined dark image.
+
+No loop was required for this operation.
+
+The median-combined dark image has shape:
+
+(1024, 1024)
+
+
+Problem 2b
+----------
+I printed the requested pixel from the median-combined dark image.
+
+The value of pixel index [217, 184] was:
+
+19.0
+
+
+Problem 2c
+----------
+I added a HISTORY entry to the dark FITS header stating that the image
+is a median-combined dark frame.
+
+The command used was:
+
+darkhead.add_history("Median-combined dark frame.")
+
+
+Problem 2d
+----------
+I wrote the median-combined dark image, together with the modified FITS
+header, to:
+
+dark_13s_med.fits
+
+I used astropy.io.fits.writeto() to write the file.
+
+
+Problem 2e
+----------
+I first saved the value of pixel index [217, 184] in the first object
+frame before dark subtraction.
+
+The original value was:
+
+10879.0
+
+I then subtracted the median-combined dark image from every object image
+using:
+
+objcube -= meddark
+
+NumPy broadcasting applies the 2D median-dark frame to every image in
+the 3D object cube. This allows the subtraction to be done without a
+loop.
+
+The use of -= also performs the operation in place instead of creating
+an unnecessary additional object cube.
+
+After dark subtraction, pixel index [217, 184] in the first object
+frame was:
+
+10860.0
+
+The difference is:
+
+10879.0 - 10860.0 = 19.0
+
+This agrees with the median-dark value of 19.0 at the same pixel,
+showing that the dark subtraction behaved as expected.
+
+I added a HISTORY entry to the first object's FITS header stating that
+the median-combined 13-second dark frame had been subtracted.
+
+I then wrote only the first dark-subtracted object image to the filename
+specified in the homework:
+
+hw7_prakash_prob2_graph1.fits
+
+The two FITS files produced by the homework were therefore:
+
+dark_13s_med.fits
+hw7_prakash_prob2_graph1.fits
+
+I tested Homework 6 locally using:
+
+python3.12 hw6_prakash.py
+
+The program completed successfully without errors.
+
+
+I tested Practicum 4 and Homework 6 on Stokes.
+
+I first loaded the Anaconda scientific Python environment using:
+
+module load anaconda/anaconda-2024.10
+
+I verified that Python, NumPy, and Astropy were available.
+
+I then ran:
+
+python practicum4_prakash.py
+
+and:
+
+python hw6_prakash.py
+
+Both programs completed successfully on Stokes.
+
+****Out Sun Oct 4 16:23:11 EDT 2026
+
+****In Wed Oct 7 14:36:56 EDT 2026
+HW 6 discussion
+
+Broadcasting- it takes like one line to code. Easier to write and easy to debug. 
+
+Working as a team with Zeina and Ishita.
+In class Q- Is the moon made of cheese? Maybe. 
+Why is it important to figure out?
+So that we can know the origin of moon and their samples where they came from which will us the clues on how moons of other celestial bodies made of.
+
+Possible competing ideas?
+
+It's important to figure out the idea is right?. Artemis 3 mission to re-verify apollo samples. We have to test the chemical composition. It might be affecting the lunar atmosphere. 
+Since landing would be difficult on cheesy surface, we need to build robotic arms for sample return mission and at the same time we 
+
+How can you figure out which idea is right?
+Age of the cheese, is it moldy (the dark parts of the moon)
+
+***In Sat Oct 10 12:20:12 EDT 2026
+Rishant Prakash
+AST 5765
+Homework 7 - Problem 2
+Literature overview: HD 189733b
+
+
+Paper 1
+Knutson et al. (2007)
+"A map of the day-night contrast of the extrasolar planet HD 189733b"
+
+Knutson et al. studied the hot Jupiter HD 189733b to understand how efficiently its atmosphere redistributes heat from the permanently illuminated dayside to the
+nightside. Using the 8 μm channel of the Spitzer Space Telescope, they monitored the system for more than half an orbit and measured changes in infrared brightness as
+different parts of the planet rotated into view. They found that the planet’s hemisphere-averaged brightness temperature varied from about 973 K to 1212 K, indicating a
+relatively small day-night temperature contrast and therefore efficient heat transport through the atmosphere. The brightest region was also shifted eastward from the
+substellar point, showing that atmospheric winds move the hottest region away from the point receiving the most direct stellar radiation. Overall, the study showed that infrared
+phase curves can be used to infer large-scale atmospheric circulation and temperature structure on exoplanets that cannot be directly resolved.
+
+Paper 2
+Charbonneau et al. (2008)
+"The Broadband Infrared Emission Spectrum of the Exoplanet HD 189733b"
+
+Charbonneau et al. used secondary-eclipse observations from the Spitzer Space Telescope to measure the dayside infrared emission of the hot Jupiter HD 189733b at
+wavelengths from 3.6 to 24 μm. By comparing the planet-to-star flux ratios across several infrared bands, they found that the planet’s spectrum is not consistent with
+simple blackbody radiation. The unusually strong emission near 3.6–4 μm is interpreted as radiation escaping through a region of relatively low atmospheric opacity, while the
+lower emission between about 4.5 and 8 μm is consistent with molecular absorption, particularly from water vapor. Their atmospheric models favor a temperature structure
+without a high-altitude thermal inversion, unlike the more strongly irradiated hot Jupiter HD 209458b. Overall, the study showed that broadband secondary-eclipse
+measurements can reveal the temperature structure, molecular absorption, and energy transport within exoplanet atmospheres.
+
+
+Paper 3
+Evans et al. (2013)
+"The Deep Blue Color of HD 189733b"
+
+Evans et al. used Hubble Space Telescope observations of the secondary eclipse of HD 189733b to measure how much visible light the planet reflects and therefore determine
+its color and atmospheric properties. They found that the geometric albedo is relatively high at blue wavelengths, about 0.40 between 290 and 450 nm, but drops to below 0.12
+between 450 and 570 nm, indicating that the planet would appear deep blue. The authors interpret this strong wavelength dependence as evidence for reflective clouds
+or haze that efficiently scatter short-wavelength light, while absorption, particularly from sodium at longer visible wavelengths, reduces the reflected signal toward the red. Their
+simple atmospheric models suggest that clouds located at intermediate altitudes can reproduce the observed albedo trend, showing that visible-light secondary eclipses can
+provide constraints on the scattering particles, absorbers, and vertical cloud structure of hot-Jupiter atmospheres.
+
+
+Paper 4
+Zhang et al. (2024)
+"Retrievals on NIRCam transmission and emission spectra of HD 189733b with PLATON 6"
+
+Zhang et al. used JWST/NIRCam transmission and emission spectra of the hot Jupiter HD 189733b to better constrain its atmospheric composition and thermal structure.
+Using an updated version of the PLATON retrieval code, they found that the atmosphere has a metallicity of several times the solar value and a C/O ratio of about 0.4, with
+broadly consistent results from both transit and eclipse observations. The spectra show strong evidence for water, carbon dioxide, carbon monoxide, and hydrogen sulfide,
+while methane appears depleted at the terminator, possibly because of photochemistry or atmospheric mixing. The emission data also provide tentative evidence for a weak
+thermal inversion at low pressures on the dayside. In addition to these atmospheric results, the paper introduces PLATON 6, which includes GPU acceleration and improved
+opacity and retrieval capabilities designed for JWST-quality observations. Overall, the study demonstrates how JWST can provide much tighter constraints on exoplanet
+atmospheres while also showing that some inferred properties, especially C/O ratio, remain sensitive to model assumptions.
+
+***OUT Sun Oct 11 10:26:10 EDT 2026
+
+
+***IN Sun Oct 11 17:28:22 EDT 2026
+
+Homework 7: Fitting Data and Scientific Data Presentation
+October 2026
+
+I worked in the directory:
+
+/Users/cosmic-rishant/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/UCF/UCF_PhD_coursework/Sem_1/Adv Data Analysis/ast5765/homework/hw7_prakash
+
+My main homework file is:
+
+hw7_prakash.py
+
+The input data file is:
+
+hw7_synthetic_transit_lightcurve.csv
+
+
+Problem 2
+---------
+I read the four assigned papers about HD 189733b and wrote my own
+1-2 paragraph overview of each paper in:
+
+hw7_prakash_problem2_literature.txt
+
+I did not use AI to write these summaries, following the assignment
+instructions.
+
+Problem 3a
+----------
+I read the synthetic transit light curve from:
+
+hw7_synthetic_transit_lightcurve.csv
+
+using NumPy.
+
+The dataset contains 500 observations spanning:
+
+-0.05 to +0.05 days.
+
+I plotted normalized flux as a function of observational time and saved
+the publication-ready figure as:
+
+hw7_prakash_problem3a_transit.png
+
+
+Problem 3b(i)
+-------------
+I wrote a function called box_window() to represent the transit as a
+rectangular window.
+
+The function takes observational time, transit center, transit width,
+and fractional transit depth as input.
+
+Outside the transit the normalized model flux is 1.0, and inside the
+transit the flux is:
+
+1.0 - depth
+
+
+Problem 3b(ii)
+--------------
+I fit the synthetic transit data using scipy.optimize.curve_fit().
+
+The fitted properties were approximately:
+
+center = 0.0000 days
+width = 0.0200 days
+fractional transit depth = 0.00978652
+
+The hard-edged rectangular model is discontinuous, so curve_fit does not
+provide a very robust optimization of the center and width. However,
+inspection of the data shows that the transit extends approximately from
+-0.00992 to +0.00992 days, independently confirming a center near zero
+and a full width of approximately 0.020 days.
+
+I estimated the observational uncertainty using the standard deviation
+of the out-of-transit measurements:
+
+sigma_flux = 0.00052516
+
+The goodness-of-fit statistics were:
+
+chi-square = 482.027
+degrees of freedom = 497
+reduced chi-square = 0.9699
+probability of obtaining a worse chi-square = 0.6767
+
+The reduced chi-square is close to 1 and the probability is not small,
+so the rectangular model provides an acceptable fit to this synthetic
+dataset.
+
+For real observations, if the box model produced a poor fit I would
+inspect the residuals and uncertainties and use a more realistic
+transit model that includes ingress, egress, and stellar limb darkening.
+
+
+Problem 3b(iii)
+---------------
+The transit depth is related to the stellar and planetary radii by:
+
+depth = (Rp / Rstar)^2
+
+Therefore:
+
+Rp = Rstar * sqrt(depth)
+
+Using:
+
+Rstar = 1.14 R_sun
+
+and:
+
+depth = 0.00978652
+
+I obtained:
+
+Rp = 0.11278 R_sun
+
+
+Problem 3b(iv)
+--------------
+I plotted the observations together with the best-fit rectangular
+transit model and saved the publication-ready figure as:
+
+hw7_prakash_problem3b_fit.png
+
+
+Problem 3c
+----------
+The assignment specifies:
+
+sigma_Rstar = 0.01 R_sun
+sigma_depth = 0.002
+
+For:
+
+Rp = Rstar * sqrt(depth)
+
+I propagated the independent uncertainties using:
+
+sigma_Rp =
+sqrt[
+    (sqrt(depth) * sigma_Rstar)^2
+    +
+    (Rstar / (2 * sqrt(depth)) * sigma_depth)^2
+]
+
+The resulting uncertainty was:
+
+sigma_Rp = 0.01157 R_sun
+
+Therefore my final planetary radius is:
+
+Rp = 0.11278 +/- 0.01157 R_sun
+
+or, with appropriate rounding:
+
+Rp = 0.113 +/- 0.012 R_sun
+
+
+Local testing
+-------------
+My original system Python environment contained incompatible versions
+of NumPy and SciPy. To avoid modifying the system installation, I
+created a Python virtual environment in the HW7 folder and installed
+compatible scientific Python packages.
+
+I activated the environment and verified:
+
+NumPy 1.26.4
+SciPy 1.11.4
+
+I then ran:
+
+python hw7_prakash.py
+
+The program completed successfully without errors.
+
+Problem 3b(i)
+-------------
+I wrote a function called box_window() to represent a rectangular
+transit.
+
+The function accepts:
+
+1. observational time,
+2. center of the transit,
+3. full transit width,
+4. fractional transit depth.
+
+Outside the transit the normalized flux is 1. Inside the transit the
+model flux is 1 - depth.
+
+
+Problem 3b(ii)
+--------------
+I used scipy.optimize.curve_fit() to fit the rectangular transit model
+to the synthetic observations.
+
+My initial estimates were:
+
+center = 0.0 days
+width = 0.02 days
+depth = 0.01
+
+The best-fit parameters were approximately:
+
+center = 0.0000 days
+width = 0.0200 days
+fractional transit depth = 0.0097865
+
+I estimated the observational scatter from the out-of-transit data.
+
+The fit statistics were approximately:
+
+chi-square = 482.0
+degrees of freedom = 497
+reduced chi-square = 0.970
+probability of obtaining a worse chi-square = 0.677
+
+The reduced chi-square is close to 1 and the probability is not small,
+so the simple box model is consistent with the scatter in this synthetic
+dataset.
+
+For a poor fit, I would inspect the residuals and uncertainties and
+replace the simple box with a more realistic transit model that includes
+finite ingress/egress and stellar limb darkening if necessary.
+
+
+Problem 3b(iii)
+---------------
+I calculated the planet radius from the transit depth using:
+
+depth = (Rp / Rstar)^2
+
+therefore:
+
+Rp = Rstar * sqrt(depth)
+
+Using:
+
+Rstar = 1.14 R_sun
+
+and the fitted depth:
+
+depth = 0.0097865
+
+I obtained:
+
+Rp = approximately 0.1128 R_sun
+
+
+Problem 3b(iv)
+--------------
+I plotted the observed data together with the best-fit rectangular
+transit model.
+
+The figure was saved as:
+
+hw7_prakash_problem3b_fit.png
+
+
+Problem 3c
+----------
+I propagated the uncertainty in stellar radius and fractional transit
+depth.
+
+I used:
+
+stellar radius uncertainty = 0.01 R_sun
+fractional depth uncertainty = 0.002
+
+For:
+
+Rp = Rstar * sqrt(depth)
+
+the propagated uncertainty is:
+
+sigma_Rp =
+sqrt[
+    (sqrt(depth) * sigma_Rstar)^2
+    +
+    (Rstar / (2 * sqrt(depth)) * sigma_depth)^2
+]
+
+I obtained approximately:
+
+Rp = 0.1128 +/- 0.0116 R_sun
+
+or, rounded appropriately:
+
+Rp = 0.113 +/- 0.012 R_sun
+
+
+Local testing
+-------------
+I tested the code using:
+
+python3.12 hw7_prakash.py
+
+The script completed successfully and produced both requested plots.
+
+
+Stokes testing
+--------------
+I connected to the UCF VPN using Cisco AnyConnect and logged into
+Stokes using:
+
+ssh ri061277@stokes.ist.ucf.edu
+
+I created the Homework 7 directory with:
+
+mkdir -p ~/hw7_prakash
+
+I copied the Homework 7 Python script, synthetic transit CSV,
+literature overview, publication-ready plots, Git history screenshot,
+and current course log to Stokes using scp.
+
+On Stokes I loaded the Anaconda scientific Python environment using:
+
+module load anaconda/anaconda-2024.10
+
+I tested the homework using:
+
+MPLBACKEND=Agg python hw7_prakash.py
+
+The program completed successfully on Stokes and reproduced my
+local results:
+
+best-fit center = 0.0000 days
+best-fit width = 0.0200 days
+fractional transit depth = 0.00978652
+chi-square = 482.027
+degrees of freedom = 497
+reduced chi-square = 0.9699
+probability of a worse chi-square = 0.6767
+planet radius = 0.11278 R_sun
+planet radius uncertainty = 0.01157 R_sun
+
+My final rounded result is:
+
+Rp = 0.113 +/- 0.012 R_sun
+
+***OUT Mon Oct 12 13:15:42 EDT 2026
+
+***IN Wed Oct 14 15:42:52 EDT 2026
+
+To read the FITS file and plot a histogram I used also with some help of AI 
+
+A. Read in the FITS file with the appropriate command.
+
+import numpy as np
+import matplotlib.pyplot as plt
+from astropy.io import fits
+
+# Read FITS image
+image = fits.getdata("flat.0005bsub.fits")
+pixels = image.ravel()
+pixels = pixels[np.isfinite(pixels)]
+
+# Plot broad histogram
+plt.figure(figsize=(10, 6))
+plt.hist(pixels, bins=np.arange(pixels.min(),
+                              pixels.max() + 5, 5),
+         color="steelblue")
+
+plt.xlabel("Pixel Value")
+plt.ylabel("Frequency")
+plt.title("Histogram of Flat-Field Image")
+plt.xlim(38000, 47000)
+plt.show()
+
+
+For part B : . Make a histogram with matplotlib or numpy's "histogram" routine using a bin width of 5. This gives you a 1-D array of pixel values and a 1-D array of frequencies. The pixel values array will have 1 more element than the frequencies array, so you should correct for that.
+
+# B. Histogram with bin width = 5
+bins = np.arange(pixels.min(), pixels.max() + 5, 5)
+counts, edges = np.histogram(pixels, bins=bins)
+
+- C. Find the peak of this histogram. Your answer should be near a pixel value of 42800. Fitting the entire histogram is unnecessary, since we really only want the peak. So grab out a part of each of the two arrays that correspond to pixel values within say 250 of the peak.
+- Added for clarity: this isn't asking to use ±250 index numbers from the location of the peak, it's literally ±250 numbers from the location of the peak. So it should be approximately 42400 to 43100.
+
+
+# Convert bin edges to bin centers
+Values = (edges[:-1] + edges [1:])/2
+
+# Find Histogram peak
+peak = Values[np.argmax(counts)]
+print("Histogram peak:", peak)
+
+Output: 
+Histogram peak: 42847.5
+
+
+# select values withing 250 of peak
+mask = (Values >= peak - 250) & (Values <= peak + 250)
+x = Values[mask]
+y = counts[mask]
+
+- D. Make a plot of just this part of the histogram. 
+
+# D. Plot selected histogram
+plt.figure(figsize=(9, 5))
+plt.step(x, y, where="mid")
+plt.xlabel("Pixel value")
+plt.ylabel("Frequency")
+plt.title("Histogram near peak")
+plt.savefig("histogram_peak.png", dpi=300)
+plt.show()
+
+
+ - E. You should be able to tell by inspection of that plot that neither a Gaussian nor a parabola would give an adequate fit. The histogram simply doesn't have a shape like those functions. So a better option is a third-order polynomial, a cubic. 
+        - You can either code your own polynomial funct using scipy optimization or use numpy's *polyfit* (https://numpy.org/doc/stable/reference/generated/numpy.polyfit.html) and *polyval* (https://numpy.org/doc/stable/reference/generated/numpy.polyval.html#numpy.polyval) functions to find and plot the best-fitting cubic polynomial.
+
+# E. Fit cubic (center x for numerical stability)
+coeff = np.polyfit(x - peak, y, 3)
+
+x_fit = np.linspace(x.min(), x.max(), 1000)
+y_fit = np.polyval(coeff, x_fit - peak)
+
+# F. Find fitted polynomial maximum
+mode = x_fit[np.argmax(y_fit)]
+print("Cubic-fit mode:", mode
+
+Result : 
+Cubic-fit mode: 42855.75825825826
+
+# G. Plot histogram and cubic fit
+plt.figure(figsize=(9, 5))
+plt.step(x, y, where="mid", label="Histogram")
+plt.plot(x_fit, y_fit, "r-", linewidth=2,
+         label="Cubic polynomial")
+plt.axvline(mode, color="green", linestyle="--",
+            label=f"Mode = {mode:.2f}")
+
+plt.xlabel("Pixel value")
+plt.ylabel("Frequency")
+plt.title("Flat-field histogram with cubic fit")
+plt.legend()
+plt.tight_layout()
+plt.savefig("flat_histogram_cubic_fit.png", dpi=300)
+plt.show()
+
+*****OUT Wed Oct 14 17:48:46 EDT 2026
+
+****IN Sun Oct 18 21:39:23 EDT 2026
+
+Practicum 5: Combining Frames and Infrared Sky Correction
+October 2026
+
+I worked in the directory:
+
+/Users/cosmic-rishant/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/UCF/Coursework_PhD/Sem_1/Adv_Data_Analysis/ast5765/homework/p5_prakash
+
+I created the Practicum 5 working file:
+
+practicum5_prakash.py
+
+Practicum 5 continues the infrared image reduction from HW6. I reused
+the previous image-reduction code needed to construct the dark-subtracted
+object cube.
+
+I marked inherited code changes with comments beginning with:
+
+# FIXED: 2026-10-18
+
+The program read:
+
+9 object frames
+2 dark frames
+
+Each image has dimensions:
+
+1024 x 1024 pixels
+
+The object data cube had shape:
+
+(9, 1024, 1024)
+
+The dark data cube had shape:
+
+(2, 1024, 1024)
+
+I median-combined the dark frames along axis 0 to create a 2D median
+dark image and subtracted that image from every object frame using
+NumPy broadcasting.
+
+The dark-subtracted object cube retained shape:
+
+(9, 1024, 1024)
+
+
+Problem 2: normmedcomb()
+------------------------
+I wrote a function called normmedcomb() to perform normalized median
+combination of a 3D image cube.
+
+The function accepts:
+
+1. a three-dimensional data array with dimensions
+   (nframe, ny, nx)
+
+2. an optional normalization region in the form
+
+   ((y1, x1), (y2, x2))
+
+If no normalization region is supplied, the whole 2D image is used.
+
+Inside the function I made a copy of the input array so that the data
+in the caller would not be modified.
+
+For each image, I calculated the median value in the normalization
+region using:
+
+np.median(normdata, axis=(1, 2))
+
+This produced one normalization factor for each image.
+
+I then normalized every complete frame by its own normalization factor
+using NumPy broadcasting:
+
+normalized =
+    work / normfactors[:, np.newaxis, np.newaxis]
+
+Finally, I median-combined the normalized frames along axis 0:
+
+np.median(normalized, axis=0)
+
+The function returns:
+
+1. the normalized median-combined 2D image
+2. the 1D array containing the normalization factors
+
+
+Problem 3
+---------
+I called normmedcomb() on the dark-subtracted object cube using the
+normalization region specified in the Practicum:
+
+((225, 225), (-225, -225))
+
+This region avoids the outer 225 pixels on each side of the detector
+when determining the frame normalization.
+
+The normalization factors were:
+
+[10864.0, 11057.0, 10536.0, 10558.5, 11046.0,
+ 10623.0, 9916.5, 9916.5, 9859.5]
+
+There were 9 normalization factors, one for each object frame.
+
+I explicitly checked that normmedcomb() did not modify the original
+dark-subtracted object cube using np.array_equal().
+
+The result was:
+
+Input cube unchanged by normmedcomb(): True
+
+The normalized median-combined sky image had shape:
+
+(1024, 1024)
+
+I wrote this image to:
+
+sky_13s_mednorm.fits
+
+The resulting FITS file was approximately 8.0 MB.
+
+I also added a FITS HISTORY entry stating that the image is a normalized
+median-combined sky frame and recorded the normalization region used.
+
+I tested the Practicum locally with:
+
+python3.12 practicum5_prakash.py
+
+The program completed successfully without errors.
+
+
+-------------------------------------------------------------------------------------
+A side note/schematic for HW8 for my understanding
+
+object frame
+     ↓
+measure median level in normalization region
+
+normalized sky
+     ↓
+measure median level in same region
+
+scale factor =
+object median / normalized-sky median
+
+scaled sky =
+normalized sky × scale factor
+
+corrected object =
+object − scaled sky
+-------------------------------------------------------------------------------------
+Homework 8: Array Corrections
+October 2026
+
+I continued from the completed Practicum 5 work in hw8_prakash.py.
+
+The Practicum 5 normalization region was:
+
+((225, 225), (-225, -225))
+
+The normalization factors were:
+
+[10864.0, 11057.0, 10536.0, 10558.5, 11046.0,
+ 10623.0, 9916.5, 9916.5, 9859.5]
+
+The normalized median sky image was written to:
+
+sky_13s_mednorm.fits
+
+
+Problem 2: skycormednorm()
+--------------------------
+I wrote a function called skycormednorm() to subtract the normalized
+median sky from an individual dark-subtracted object frame.
+
+The function accepts:
+
+1. a 2D dark-subtracted object frame,
+2. the 2D normalized median sky frame,
+3. an optional normalization region.
+
+If no normalization region is supplied, the whole image is used.
+
+The function calculates the median object level in the chosen
+normalization region. This provides the normalization factor needed
+to restore the normalized sky to the brightness scale of the
+individual object frame.
+
+The de-normalized sky is calculated using:
+
+denormalized_sky = normalized_sky * normfactor
+
+The final sky-corrected image is then:
+
+corrected = object_frame - denormalized_sky
+
+I made copies of the object and sky arrays inside the function so
+that the input arrays in the caller were not modified.
+
+I explicitly tested this and obtained:
+
+Object input unchanged: True
+Sky input unchanged: True
+
+
+Applying the correction
+-----------------------
+I created a 3D output cube and applied skycormednorm() in a loop to
+all 9 dark-subtracted object frames.
+
+The resulting sky-subtracted cube had shape:
+
+(9, 1024, 1024)
+
+The value of pixel [217, 184] in the final sky-subtracted object frame
+was:
+
+-97.3820904553013
+
+The value can be rounded for reporting as:
+
+-97.38
+
+I wrote only the final corrected object frame to:
+
+stars_13s_9_nosky.fits
+
+The output FITS file was approximately 8.0 MB.
+
+The Practicum 5 normalized median sky file was also approximately
+8.0 MB:
+
+sky_13s_mednorm.fits
+
+
+Local testing
+-------------
+I tested the full HW8 code locally using:
+
+python3.12 hw8_prakash.py
+
+The program completed successfully without errors.
+
+The final output included:
+
+Object input unchanged: True
+Sky input unchanged: True
+Sky-subtracted object cube shape: (9, 1024, 1024)
+Last frame pixel [217, 184] after sky subtraction = -97.3820904553013
+
+The required output file stars_13s_9_nosky.fits was created
+successfully.
+
+****OUT Mon Oct 19 01:44:37 EDT 2026
+
+-----PROJECT BEGINS !!---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+****IN Fri Nov 20 14:00:12 EDT 2026
+
+Day 1: Read projdesc-2020.pdf and projspec-2020.pdf. Made a checklist of the numbered steps and expected outputs. Reviewed my earlier homework for FITS handling, median combination, and function documentation. Inventory the 22 input frames and inspect their headers.
+Total 3 hrs.
+
+****OUT Fri Nov 20 17:22:04 EDT 2026
+-------------------------------------------------------------------------------------------
+
+****IN Sat Nov 21 15:01:22 MST 2026
+
+Worked on Writing and testing the numerical routines. Checking spline interpolation against known functions. Build synthetic spectra with known positive, negative, and fractional-pixel shifts. Verify that cross-correlation recovers the shifts and flags unreliable matches.
+
+Total 6 hrs
+****OUT Sat Nov 21 21:12:54 MST 2026
+
+-------------------------------------------------------------------------------------------
+****IN Sun Nov 22 09:21:01 MST 2026
+
+Median-combined the bias frames, normalized and combined the flats, and calibrated the galaxy and lamp images. Checked the requested pixel values. Plotted the galaxy brightness profile, located the center, extracted five-row spectra, and saved the mapping to original detector rows.
+Total 7.5 hrs
+
+****OUT Sun Nov 22 04:30:22 MST 2026
+-------------------------------------------------------------------------------------------
+****IN Mon Nov 23 08:11:31 MST 2026
+
+Chose sky rows from the spatial profile. Measured instrumental shifts using the lamp spectra. Compared direct sky subtraction with subtraction after shifting the sky template. Inspected residuals around sky emission lines.
+
+****OUT Mon Nov 23 11:20:34 MST 2026
+-------------------------------------------------------------------------------------------
+****IN Tue Nov 24 07:22:41 MST 2026
+
+Measured galaxy shifts relative to the central spectrum and subtracted the lamp shifts. Inspected the correlation peaks and Hα signal. Recorded the acceptance criteria and rejection reasons, and verified that the central shift is zero.
+Total 3 hrs
+Started writing on the ApJ Latex format (twocolumn style in AASTeX631) overleaf.
+****OUT Tue Nov 24 10:45:00 MST 2026
+-------------------------------------------------------------------------------------------
+****IN Wed Nov 25 06:48:22 MST 2026
+
+Identifed lamp lines using the supplied list and reference atlas. Fit the two widely separated endpoint lines, derived the wavelength dispersion, and checked residuals for intermediate lines. Converted the corrected pixel shifts to velocities using the observed central Hα wavelength.
+
+Organised and wrote on Latex.
+
+Totak 3 hrs
+
+****OUT Wed Nov 25 10:12:01 MST 2026
+-------------------------------------------------------------------------------------------
+****IN Thu, Nov 26 07:28:20 MST 2026
+"I hope you had Happy thanksgiving whoever would be reading it! :)"
+
+Plotted the signed rotation curve. Estimated the velocity scatter about a smooth trend. Converted original detector row offsets to radii in kpc and propagated the positional uncertainty. Checked an outer point by hand to catch unit or indexing errors.
+Total 3 hrs
+****OUT Thu, Nov 26 10:44:16 MST 2026
+-------------------------------------------------------------------------------------------
+****IN Fri, Nov 27 10:31:30 MST 2026
+Calculated the enclosed mass and derived its uncertainty. Compared a flat outer rotation curve with a Keplerian decline. Repeated the velocity measurement with an Hα-only window and an alternate sky region to assess sensitivity.
+25% content written on Latex! 
+
+Total 3 hrs
+****OUT FRI, Nov 27 13:21:00 MST 2026
+-------------------------------------------------------------------------------------------
+****IN Sun, Nov 29 12:20:02 EDT 2026
+Finishing writing the paper from the saved outputs. Included the uncertainty derivation, observations and results tables, and figures with units and captions. Explain what the data say about extended mass and what additional evidence would be needed to estimate a dark-matter fraction. 
+Used Grammarly-AI for grammar check and condensing my sentences and thoughts in a workflow for better phrasing using chatGPT.
+
+Total hrs : 14 hr (with an hr of break)
+
+**** OUT Mon, Nov 30 02:22:11 EDT 2026
+-------------------------------------------------------------------------------------------
+**** IN Fri, Dec 4 09:22:22 EDT 2026
+
+Reviewed the script against the handout and improved comments and spacing. Run the exact grading command from a clean copy with PYTHONPATH unset. Compared the regenerated figures and results with the paper. 
+Total hrs : 4 hrs (rest break hrs)
+
+**** OUT Fri, Dec 4 16:38:45 EDT 2026
+
+-------------------------------------------------------------------------------------------
+
+**** IN Mon Dec 7 14:22:00 EDT 2026
+Final check, Git history, Stokes check. Zipping.
+
+Signing off !!
+
+**** OUT Mon Dec 7 20:12:20 EDT 2026
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

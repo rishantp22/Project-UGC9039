@@ -1,0 +1,74 @@
+Rishant Prakash
+Log for AST 5765, Fall 2026
+Here I'm attaching my understanding of the prompts and their explanations I learnt through AI for code related to the project.
+These prompts are retrospective, since I don't recall all of them but trying my best to give full image of how I finished the project with AI assistance for coding and understanding the concept, and also for LATEX formatting.
+
+After giving the context of this project:
+I took help in designing a Python workflow that preserves the original observations and saves calibrated images, measurements, diagnostic plots, and numerical results. Separate reusable numerical functions from project-specific settings. Explain the coordinate conventions and processing order before implementing them."
+
+To check the python environment:
+Check that the available Python environment can import the scientific packages required for this project. Diagnose any compatibility problems, identify a working environment, and provide a reproducible launcher. Record the environment actually used."
+I recorded : Any dependency failures and the environment that successfully ran the analysis.
+
+For interpolation:
+Implementing the cubic-spline interpolation routine required by the assignment. Explaining its inputs and outputs, how it handles fractional-pixel coordinates, and what happens outside the sampled domain. Testing it against an analytic cubic and an independently evaluated Gaussian"\
+
+For cross-correlation:
+A function that measures the relative displacement between two spectra using cross-correlation. Use subpixel interpolation and a fitted correlation peak. Define the shift sign explicitly, prevent periodic wraparound, and flag unreliable or boundary peaks
+I recorded : The algorithm, sign convention, allowed shifts, fit method, and failure handling.
+
+For Validating shift measurements:
+Testing the cross-correlation function using synthetic spectra with known positive, negative, zero, and fractional-pixel shifts. Include changes in brightness, additive backgrounds, noise, constant spectra, and shifts outside the search range. Compare recovered shifts with the known inputs.
+I recorded -Expected versus recovered shifts. Explaining that synthetic accuracy tests do not establish the uncertainty of the real galaxy measurements.
+
+For Constructing the master bias - like Which frames were combined, the combination method, and the resulting calibration product.
+Read the ten bias frames, inspecting their properties, and median-combine them into a master bias. Explaining why a residual bias correction is still measured even though the instrument removed the nominal bias.
+
+Constructing the normalized flat
+Subtracting the master bias from each dome flat, normalize each flat using a suitable interior region, and median-combine the normalized frames.
+
+Correcting the galaxy and lamp
+Appling the master bias and normalized flat to the galaxy and lamp images. Saved floating-point FITS products with processing histories. Compare the raw and corrected frames and calculate the diagnostic pixel values requested by the assignment
+
+Finding the center and extracting spectra
+The center, stripe height, number of extracted spectra, and coordinate mapping. Note the tradeoff between signal quality and spatial sampling.
+
+Estimating the sky spectrum
+The adopted sky rows, evidence supporting the choice, and remaining uncertainty.
+
+Measuring instrumental shifts and aligning the sky
+he lamp-shift range, sky alignment method, and comparison with unshifted sky subtraction.
+
+Measuring galaxy shifts and selecting reliable spectra
+Cross-correlate each sky-subtracted galaxy spectrum against the central spectrum over the region containing Hα, [N II], and [S II]. Subtract the instrumental lamp shift. Assess reliability using correlation quality, emission-line strength, and peak-fit status.
+I recorded: The spectral window, quality criteria, accepted sample, and rejected measurements. Selection should not be justified by whether a point makes the rotation curve look smoother.
+
+Wavelength calibration
+For identifying the lamp lines, fit their centers, and how to calculate the wavelength dispersion. Check intermediate lines for calibration errors.
+
+Velocity calculation
+Converting the corrected spectral shifts into velocities relative to the galaxy center. Explain the equation and sign convention.
+
+Velocity uncertainty
+Fit a smooth polynomial to the rotation curve and estimate the velocity uncertainty from its residuals. Explain the limitations.
+
+Physical radius
+Calculate the prescribed Hubble-flow distance and convert original pixel offsets into physical radii. Propagate the positional uncertainty.
+
+Mass and uncertainty
+Calculate the enclosed dynamical mass using (M=RV^2/G). Derive its uncertainty and explain the assumptions
+
+Dark-matter interpretation
+“Compare constant-speed and Keplerian models for the outer rotation curve. Explain what the results imply about extended mass and what they cannot establish about dark matter.”
+
+22. Sensitivity checks
+“Repeat the velocity analysis using an Hα-only window and an alternative sky region. Compare the differences with the adopted uncertainty.”
+
+For figures
+results plots with clear labels, units, error bars, and captions.
+
+For Paper
+Used LATEX formatting for the paper. 
+
+Appendix
+all the unique plots to the appendix using LATEX. Check figure numbering, completeness, and readability.
